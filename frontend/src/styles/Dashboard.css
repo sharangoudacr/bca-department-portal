@@ -1,0 +1,64 @@
+/* Background */
+.dashboard-page {
+  padding: 40px;
+  background: #f1f5ff;
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* Header */
+.dashboard-header h1 {
+  font-size: 36px;
+  color: #003f88;
+  margin-bottom: 5px;
+}
+
+.dashboard-header p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+/* Card container */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  width: 80%;
+  margin: auto;
+}
+
+/* Single card */
+.dash-card {
+  background: white;
+  padding: 25px 20px;
+  border-radius: 16px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  border: 1px solid #dce7ff;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.dash-card h3 {
+  font-size: 22px;
+  color: #004aad;
+  margin-bottom: 10px;
+}
+
+.dash-card p {
+  font-size: 15px;
+  color: #555;
+}
+
+/* Hover Effect */
+.dash-card:hover {
+  background: #004aad;
+  color: white;
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+.dash-card:hover h3,
+.dash-card:hover p {
+  color: white;
+}

@@ -1,0 +1,60 @@
+/* src/styles/Navbar.css */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #004aad; /* Dark Blue */
+  color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-branding h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 20px; /* Space between links */
+  align-items: center;
+}
+
+.navbar-links a,
+.navbar-links .logout-button {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effect for links and buttons */
+.navbar-links a:hover,
+.navbar-links .logout-button:hover {
+  background-color: #003f88; /* Slightly darker blue on hover */
+}
+
+/* Style the logout button to look distinct */
+.logout-button {
+  background: none;
+  border: 1px solid white;
+  cursor: pointer;
+}
+
+/* Responsive adjustment for small screens */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+
+  .navbar-links {
+    margin-top: 10px;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
